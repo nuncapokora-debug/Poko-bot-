@@ -1,4 +1,4 @@
-name": "whatsapp-bot",
+name": "poko-bot",
   "version": "1.0.0",
   "description": "Bot WhatsApp (Baileys) et Discord (discord.js) avec commandes et stockage JSON",
   "main": "index.js",
